@@ -1,0 +1,4 @@
+1|Barsik|3|Siberian
+2|Murka|5|British Shorthair
+3|Simba|2|Maine Coon
+4|Luna|1|Siamese
